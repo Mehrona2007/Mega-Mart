@@ -1,0 +1,1355 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+
+
+/* Asosiy navbar */
+.navbar {
+  display: flex;                   /* elementlarni bir qatorga joylash */
+  justify-content: space-between;  /* chap va o‘ngni ajratish */
+  align-items: center;             /* vertikal markazlash */
+  padding: 8px 85px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  font-family: "Poppins", sans-serif;
+  background: rgb(245, 245, 245);
+ 
+}
+
+/* Chapdagi yozuv */
+.navbar .brand {
+  font-weight: 300;
+  font-size: 15px;
+  color: rgb(138, 138, 138);
+  white-space: nowrap;
+}
+
+/* O‘ng tarafdagi iconlar joylashuvi */
+.nav-actions {
+  display: flex;                   /* ustma-ust emas, yonma-yon joylashadi */
+  align-items: center;
+  gap: 30px;                       /* icon guruhlar orasidagi masofa */
+}
+
+/* Har bir icon + yozuv guruhi */
+.action {
+  display: flex;                   /* icon va matn yonma-yon */
+  align-items: center;
+  gap: 10px;                        /* icon va matn orasidagi masofa */
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Icon stili */
+.action svg {
+  font-size: 17px;
+  color: #007bff;
+}
+
+/* Matn stili */
+.action span {
+  font-size: 12px;
+  color:rgb(138, 138, 138);
+}
+
+/* Hover effekti */
+.action:hover svg{
+  color: #007bff;
+}
+.action:hover span {
+  color: #007bff;
+}
+
+
+
+
+
+
+.nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 15px 85px;
+            
+           
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .nav-logo svg {
+            font-size: 28px;
+            color:rgb(17, 150, 207);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-logo:hover svg {
+            transform: scale(1.1);
+        }
+
+        .nav-logo h1 {
+            font-size: 28px;
+            font-weight: 700;
+            background: rgb(17, 150, 207);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: rgb(242, 248, 250);
+            border-radius: 10px;
+            padding: 8px 15px;
+            flex: 2;
+            max-width: 600px;
+            margin: 0 20px;
+           
+            transition: all 0.3s ease;
+        }
+
+        .search-box:hover {
+            background: white;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .search-box svg {
+            color:rgb(17, 150, 207);
+            margin: 0 8px;
+        }
+
+        .search-box input {
+            border: none;
+            outline: none;
+            background: transparent;
+            padding: 8px 12px;
+            font-size: 16px;
+            width: 100%;
+            color: #333;
+        }
+
+        .search-box input::placeholder {
+            color: #888;
+        }
+
+
+
+
+        .nav-actions1 {
+  display: flex;                   
+  align-items: center;
+  gap: 30px;                       
+}
+
+
+.action1 {
+  display: flex;                  
+  align-items: center;
+  gap: 10px;                        
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+
+.action1 svg {
+  font-size: 17px;
+  color: #007bff;
+}
+
+
+.action1 span {
+  font-size: 16px;
+  color:rgb(46, 45, 45);
+}
+
+
+.action1:hover svg{
+  color: #007bff;
+}
+.action1:hover span {
+  color: #007bff;
+}
+
+
+
+/*select---*/
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 85px;
+    border: 1px solid rgb(235, 235, 235);
+    gap: 42px;
+}
+
+.select-box{
+    height: 35px;
+    width: 200px;
+    padding: 5px;
+    background-color:rgb(242, 248, 250) ;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.select-box:hover{
+    background-color: rgb(0, 143, 204);
+}
+
+select:hover{
+    background-color: rgb(0, 143, 204);
+}
+
+
+
+
+  /* carousel*/
+   
+
+  .sec-carousel{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 37px 20px;
+    
+  }
+
+
+
+ .carousel{
+    max-width:1350px;
+    margin:0 auto;
+    position:relative;
+    border-radius:var(--card-radius);
+    border-radius: 20px;
+    overflow:hidden;
+    background: linear-gradient(180deg, rgba(6,18,40,1) 0%, rgb(34, 41, 69) 100%);
+    padding:10px 85px;
+    box-shadow: 0 8px 30px rgba(15,35,60,0.12);
+    display:flex;
+    align-items:center;
+    gap:24px;
+  }
+
+  /* Slide track (flex row) */
+  .slides{
+    display:flex;
+    width:100%;
+    transition: transform 0.6s cubic-bezier(.2,.9,.2,1);
+  }
+  .slide{
+     margin-bottom:50px;
+    min-width:100%;
+    display:flex;
+    gap:30px;
+    align-items:center;
+  }
+
+  /* Left content (text) */
+  .left{
+    flex:1;
+    padding-left:10px;
+  }
+  .kicker{
+    color:white;
+    font-size:50px;
+    margin-bottom:20px;
+  }
+  h1{
+     margin-bottom:40px;
+     margin-top: -20px; 
+    font-size:60px;
+    line-height:1;
+    margin:0 0 14px 0;
+    letter-spacing:1px;
+    color: white;
+  }
+  .offer{
+    font-size:24px;
+    color:rgba(230,240,255,0.85);
+  }
+
+  /* Right content (image mock) */
+  .right{
+    width:320px;
+    flex:0 0 320px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+  }
+ 
+  .watch img{ max-width:90%; max-height:90%; display:block; }
+
+  
+  .controls-bottom{
+    position:absolute;
+    left:36px;
+    bottom:22px;
+    display:flex;
+    gap:8px;
+    align-items:center;
+  }
+  .dot{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:rgb(242, 248, 250);
+    cursor:pointer;
+    transition: all .2s;
+  }
+  .dot.active{
+    transform:scale(1.6);
+    background:var(--accent);
+  }
+
+  /* Arrows */
+  .nav1{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.95);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow: 0 6px 18px rgba(10,20,40,0.15);
+    cursor:pointer;
+  }
+  .nav1.left{ left:-24px; } 
+  .nav1.right{ right:-24px; }
+  .nav1 svg{ width:20px; height:20px; fill:#0b2340; }
+
+  
+  
+
+  /*carts*/
+
+
+  .grab{
+     
+    display: flex;                   
+  justify-content: space-between;  
+  align-items: center;            
+  padding: 14px 85px;
+  border-bottom: 1px solid #ddd;
+  }
+
+  .grab h3{
+    left: 40px;
+    top: 20px;
+    font-size: 18px;
+    color: rgb(130, 130, 130);
+  }
+
+  .icon2{
+    display: flex;                   
+  align-items: center;
+  gap: 10px;                       
+  cursor: pointer;
+  transition: color 0.3s ease;
+  }
+
+  .icon2 p{
+    font-size: 13px;
+  }
+
+  .icon2 svg{
+    color:rgb(0, 143, 204) ;
+  }
+
+
+
+ /*card*/
+ 
+ 
+ .cards1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px 85px;
+   
+ }
+
+
+/* Kichikroq karta */
+.card1 {
+  width: 250px; 
+   min-height: 350px;           
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  border: 1px solid rgb(245, 245, 245);
+}
+
+
+.card1-top {
+    height: 250px;
+    width: 100%;
+  background: rgb(245, 245, 245);
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+}
+
+.card1-top img {
+  width: 75%;              
+  border-radius: 6px;
+}
+
+/* Chegirma belgisi */
+.discount {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #0090ff;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 5px 8px;
+  border-radius: 0 6px 0 6px;
+}
+
+/* Pastki yozuv qismi */
+.card-bottom {
+  background: white;
+  padding: 10px 8px;
+}
+
+.card-bottom h3 {
+  font-size: 13px;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.price {
+  margin-bottom: 4px;
+}
+
+.new-price {
+  font-weight: bold;
+  font-size: 14px;
+  color: #111;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 11px;
+  margin-left: 4px;
+}
+
+.save {
+  color: green;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+
+.card1:hover {
+  border: 2px solid #0090ff;
+  transform: scale(1.05);   
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 144, 255, 0.2); 
+}
+
+
+
+/*shop----*/
+
+
+.shop{
+     
+    display: flex;                   
+  justify-content: space-between;  
+  align-items: center;            
+  padding: 14px 85px;
+  border-bottom: 1px solid #ddd;
+  }
+
+  .shop h3{
+    left: 40px;
+    top: 20px;
+    font-size: 18px;
+    color: rgb(130, 130, 130);
+  }
+
+  .icon3{
+    display: flex;                   
+  align-items: center;
+  gap: 10px;                       
+  cursor: pointer;
+  transition: color 0.3s ease;
+  }
+
+  .icon3 p{
+    font-size: 13px;
+  }
+
+  .icon3 svg{
+    color:rgb(0, 143, 204) ;
+  }
+
+
+  /*box2----*/
+
+
+   .boxs2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px 85px;
+    
+   }
+
+   .circle-container {
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+/* --- Aylana qismi --- */
+.box2 {
+  width: 150px;
+  height: 150px;
+  background:rgb(245, 245, 245);     
+  border-radius: 50%;       
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;         
+  margin: 0 auto;           
+  
+}
+
+.box2 img {
+  width: 90px;               
+  height: 90px;
+  object-fit: contain;      
+}
+
+/* --- Pastdagi yozuv --- */
+.circle-container p {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.box2:hover {
+  border: 3px solid #0090ff;  /* Ko‘k halqa */
+  transform: scale(1.05);     /* Bi­roz kattalashadi */
+}
+
+
+
+
+
+/*-----top------*/
+
+
+.top{
+     
+    display: flex;                   
+  justify-content: space-between;  
+  align-items: center;            
+  padding: 14px 85px;
+  border-bottom: 1px solid #ddd;
+  }
+
+  .top h3{
+    left: 40px;
+    top: 20px;
+    font-size: 18px;
+    color: rgb(130, 130, 130);
+  }
+
+  .icon4{
+    display: flex;                   
+  align-items: center;
+  gap: 10px;                       
+  cursor: pointer;
+  transition: color 0.3s ease;
+  }
+
+  .icon4 p{
+    font-size: 13px;
+  }
+
+  .icon4 svg{
+    color:rgb(0, 143, 204) ;
+  }
+
+
+
+ 
+
+.carousel4-container4 {
+  width: 100%;
+  padding: 30px 85px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.carousel4 {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+  width: 100%;
+  max-width: 1400px;
+  overflow: hidden;
+}
+
+.slide4 {
+  flex: 0 0 calc(100% / 3);
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff; 
+}
+
+/* --- MUHIM QISMI --- */
+.slide4 img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;       
+  vertical-align: middle; 
+}
+
+/* Nuqtachalar */
+.dots4 {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.dot4 {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot4.active {
+  background-color: #00aaff;
+}
+
+
+
+.sos{
+  padding: 25px 85px;
+ 
+}
+
+
+
+
+.daely{
+     
+    display: flex;                   
+  justify-content: space-between;  
+  align-items: center;            
+  padding: 14px 85px;
+  border-bottom: 1px solid #ddd;
+  }
+
+  .daely h3{
+    left: 40px;
+    top: 20px;
+    font-size: 18px;
+    color: rgb(130, 130, 130);
+  }
+
+  .icon5{
+    display: flex;                   
+  align-items: center;
+  gap: 10px;                       
+  cursor: pointer;
+  transition: color 0.3s ease;
+  }
+
+  .icon5 p{
+    font-size: 13px;
+  }
+
+  .icon5 svg{
+    color:rgb(0, 143, 204) ;
+  }
+
+
+
+ .cards5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+  flex-wrap: wrap;
+  padding: 30px 85px;
+}
+
+.card5 {
+  text-align: center;
+}
+
+.cart5 {
+  background-color: #f0f0f0;   /* kart ichi kulrang */
+  width: 186px;
+  height: 186px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;         /* burchaklari yumaloq */
+}
+
+.cart5 img {
+  width: 180px;                /* rasm hajmi */
+  height: auto;
+  object-fit: contain;
+}
+
+.card5 span {
+  display: block;
+  font-weight: 300;
+  color: #333;
+  margin-top: 8px;
+  font-size: 12px;   /* ✨ yozuvni kichraytiradi */
+}
+
+.card5 h5 {
+  font-weight: 700;
+  color: #000;
+  margin-top: 3px;
+  font-size: 16px; 
+  letter-spacing: 1.5px; /* ✨ harflar orasini kengaytiradi */
+}
+
+.cart5:hover {
+  border: 2px solid #0090ff;
+  transform: scale(1.05);   
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 144, 255, 0.2); 
+}
+
+
+
+
+.footer {
+  background-color: rgb(0, 143, 204);
+  padding: 40px 100px;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-start; 
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin-right: 200px;        
+  gap: 100px;                  
+}
+
+.footer-column {
+  width: 300px;
+  margin-bottom: 30px;
+}
+
+.footer-column h2 {
+  margin-bottom: 15px;
+  font-size: 32px;
+  color:white;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color:white;
+}
+
+.footer-column p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.footer-column ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+.app-links img {
+  width: 120px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  text-align: center;           
+  padding-top: 30px;
+  border-top: 1px solid #ccc;
+  font-size: 13px;
+  color: white;
+  letter-spacing: 1.5px;
+  margin-left: 85px;        
+}
+
+
+
+
+
+
+/* === MOBIL RESPONSIVE (max-width: 768px) === */
+@media (max-width: 768px) {
+    /* Umumiy stillar */
+    body {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    /* === NAVBAR 1 === */
+    .navbar {
+        flex-direction: column;
+        padding: 8px 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .navbar .brand {
+        font-size: 12px;
+        order: 1;
+    }
+
+    .nav-actions {
+        gap: 15px;
+        order: 2;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .action {
+        gap: 5px;
+    }
+
+    .action span {
+        font-size: 10px;
+    }
+
+    .action svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    /* === ASOSIY NAVBAR === */
+    .nav {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 15px;
+    }
+
+    .nav-logo {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-logo h1 {
+        font-size: 20px;
+    }
+
+    .nav-logo svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 6px 12px;
+    }
+
+    .search-box input {
+        font-size: 14px;
+    }
+
+    .nav-actions1 {
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .action1 span {
+        font-size: 12px;
+    }
+
+    .action1 svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* === SELECT OPTIONS === */
+    .card {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    .select-box {
+        width: 100%;
+        height: 40px;
+        max-width: 300px;
+    }
+
+    .select-box select {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    /* === CAROUSEL === */
+    .sec-carousel {
+        padding: 20px 10px;
+    }
+
+    .carousel {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .slide {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .left {
+        padding-left: 0;
+    }
+
+    .kicker {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .offer {
+        font-size: 16px;
+    }
+
+    .right {
+        width: 200px;
+        flex: 0 0 auto;
+    }
+
+    .nav1 {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav1.left {
+        left: 5px;
+    }
+
+    .nav1.right {
+        right: 5px;
+    }
+
+    .controls-bottom {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 10px;
+    }
+
+    /* === GRAB SECTION === */
+    .grab {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .grab h3 {
+        font-size: 16px;
+    }
+
+    /* === CARDS === */
+    .cards1 {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .card1 {
+        width: 100%;
+        max-width: 280px;
+        min-height: 300px;
+    }
+
+    .card1-top {
+        height: 180px;
+    }
+
+    .card-bottom h3 {
+        font-size: 14px;
+    }
+
+    /* === SHOP SECTION === */
+    .shop {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .shop h3 {
+        font-size: 16px;
+    }
+
+    /* === CIRCLE CONTAINERS === */
+    .boxs2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+    .circle-container {
+        width: 45%;
+        margin-bottom: 15px;
+    }
+
+    .box2 {
+        width: 100px;
+        height: 100px;
+    }
+
+    .box2 img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .circle-container span {
+        font-size: 12px;
+    }
+
+    /* === TOP SECTION === */
+    .top {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .top h3 {
+        font-size: 16px;
+    }
+
+    /* === CAROUSEL 4 === */
+    .carousel4-container4 {
+        padding: 20px 10px;
+    }
+
+    .carousel4 {
+        flex-direction: column;
+    }
+
+    .slide4 {
+        flex: 0 0 100%;
+        height: 200px;
+    }
+
+    .dots4 {
+        margin-top: 10px;
+    }
+
+    .dot4 {
+        width: 8px;
+        height: 8px;
+    }
+
+    /* === SOS SPACER === */
+    .sos {
+        padding: 15px;
+    }
+
+    /* === DAELY SECTION === */
+    .daely {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .daely h3 {
+        font-size: 16px;
+    }
+
+    /* === CARDS 5 === */
+    .cards5 {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+    .card5 {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .cart5 {
+        width: 100%;
+        height: 150px;
+    }
+
+    .cart5 img {
+        width: 120px;
+    }
+
+    /* === FOOTER === */
+    .footer {
+        padding: 20px 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        margin-right: 0;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+
+    .footer-column h2 {
+        font-size: 24px;
+    }
+
+    .footer-column h3 {
+        font-size: 18px;
+    }
+
+    .app-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .app-links img {
+        width: 140px;
+        margin-right: 0;
+    }
+
+    .footer-bottom {
+        margin-left: 0;
+        font-size: 12px;
+    }
+
+    /* Icon containers */
+    .icon2, .icon3, .icon4, .icon5 {
+        gap: 5px;
+    }
+
+    .icon2 p, .icon3 p, .icon4 p, .icon5 p {
+        font-size: 12px;
+    }
+
+    .icon2 svg, .icon3 svg, .icon4 svg, .icon5 svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* === KUCHIRROK MOBIL (max-width: 480px) === */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 5px 10px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .action span {
+        display: none; /* Faqat icon ko'rsatish */
+    }
+
+    .nav {
+        padding: 8px 10px;
+    }
+
+    .nav-logo h1 {
+        font-size: 18px;
+    }
+
+    .search-box {
+        padding: 5px 10px;
+    }
+
+    .search-box input {
+        font-size: 12px;
+    }
+
+    .action1 span {
+        font-size: 11px;
+    }
+
+    .card {
+        padding: 8px 10px;
+    }
+
+    .carousel {
+        padding: 10px 15px;
+    }
+
+    .kicker {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .offer {
+        font-size: 14px;
+    }
+
+    .circle-container {
+        width: 40%;
+    }
+
+    .boxs2 {
+        gap: 10px;
+        padding: 10px 5px;
+    }
+
+    .circle-container {
+        width: 45%; /* 2 ta bir qatorda */
+    }
+
+    .box2 {
+        width: 70px;
+        height: 70px;
+    }
+
+    .box2 img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .circle-container span {
+        font-size: 11px;
+        margin-top: 6px;
+    }
+}
+
+    .footer-column h2 {
+        font-size: 20px;
+    }
+
+    .footer-column h3 {
+        font-size: 16px;
+    }
+}
+
+/* === YOTQIZILGAN (LANDSCAPE) HOLAT === */
+@media (max-width: 768px) and (orientation: landscape) {
+    .navbar {
+        flex-direction: row;
+        padding: 5px 10px;
+    }
+
+    .nav {
+        flex-direction: row;
+        padding: 8px 10px;
+    }
+
+    .cards1 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card1 {
+        width: 45%;
+    }
+
+    .boxs2 {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .circle-container {
+        width: 30%;
+    }
+}
+
+/* === JAVASCRIPT MOBIL CAROUSEL TURGUNLIGI === */
+@media (max-width: 768px) {
+    /* Carousel 4 ni mobil uchun moslashtirish */
+    .carousel4 {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .slide4 {
+        scroll-snap-align: start;
+        flex: 0 0 100%;
+    }
+
+    /* Touch uchun optimallashtirish */
+    .nav1 {
+        touch-action: manipulation;
+    }
+
+    /* Select elementlari mobilda yaxshi ko'rinsin */
+    select {
+        font-size: 16px; /* iOS da zoom bo'lmasligi uchun */
+    }
+}
